@@ -2,8 +2,8 @@
 
  - [ ] Terminar máquina de estado (main loop).
  - [ ] Terminar render.
- - [ ] Mejorar init.
- - [ ] Hacer menu.
+ - [ ] ~~Mejorar init.~~ Verificar si ya está.
+ - [X] Hacer menu.
  - [ ] Terminar gameloop.
  - [X] Hacer funcion move.
  - [X] Hacer funcion conquer.
@@ -12,4 +12,3 @@
  - [ ] Hacer save.
  - [ ] Hacer load.
  - [ ] Hacer AI.
-
