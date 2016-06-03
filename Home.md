@@ -2,7 +2,7 @@
 
  - [ ] Terminar máquina de estado (main loop).
  - [ ] Terminar render.
- - [ ] ~~Mejorar init.~~ Verificar si ya está.
+ - [X] ~~Mejorar init.~~ Verificar que init ya esté a punto.
  - [X] Hacer menu.
  - [ ] Terminar gameloop.
  - [X] Hacer funcion move.
