@@ -5,8 +5,8 @@
  - [ ] Mejorar init.
  - [ ] Hacer menu.
  - [ ] Terminar gameloop.
- - [ ] Hacer funcion move.
- - [ ] Hacer funcion conquer.
+ - [X] Hacer funcion move.
+ - [X] Hacer funcion conquer.
  - [ ] Hacer final de partida.
  - [ ] No generar tablero si ya esta cargado.
  - [ ] Hacer save.
