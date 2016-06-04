@@ -3,7 +3,7 @@
  - [ ] Terminar máquina de estado (main loop).
  - [ ] Terminar render.
  - [X] ~~Mejorar init.~~ Verificar que init ya esté a punto.
- - [X] Hacer menu.
+ - [ ] Hacer menu.WIP
  - [ ] Terminar gameloop.
  - [X] Hacer funcion move.
  - [X] Hacer funcion conquer.
