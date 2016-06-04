@@ -1,3 +1,2 @@
 
-_AGREGAR EN ORDEN DE PRIORIDAD DESCENDENTE DESDE ARRIBA_
-------------------------------------------------------------------------------------------------------
+__AGREGAR EN ORDEN DE PRIORIDAD DESCENDENTE DESDE ARRIBA__
