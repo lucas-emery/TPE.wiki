@@ -4,7 +4,7 @@
  - [ ] Terminar render.
  - [X] ~~Mejorar init.~~ Verificar que init ya esté a punto.
  - [x] Declarar enum estados main.
- - [ ] Implementar enum estados en getcommand
+ - [x] Implementar enum estados en getcommand
  - [ ] Hacer menu. *WIP*.
  - [x] Terminar gameloop.
  - [X] Hacer funcion move.
