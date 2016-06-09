@@ -13,5 +13,6 @@
  - [ ] No generar tablero si ya esta cargado.
  - [ ] Hacer save.
  - [ ] Hacer load.
+ - [ ] Traducir printfs
  - [x] Hacer AI.
  - [ ] Hacer memory manager.
