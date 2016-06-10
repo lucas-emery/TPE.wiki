@@ -2,7 +2,6 @@
 
  - [ ] Terminar máquina de estado (main loop).
  - [x] Terminar render.
- - [X] ~~Mejorar init.~~ Verificar que init ya esté a punto.
  - [x] Declarar enum estados main.
  - [x] Implementar enum estados en getcommand
  - [x] Hacer menu. *WIP*.
@@ -10,6 +9,7 @@
  - [X] Hacer funcion move.
  - [X] Hacer funcion conquer.
  - [x] Hacer final de partida.
+ - [ ] Nuevo Init.
  - [ ] No generar tablero si ya esta cargado.
  - [ ] Hacer save.
  - [ ] Hacer load.
