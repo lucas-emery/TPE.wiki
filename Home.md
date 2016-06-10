@@ -5,7 +5,7 @@
  - [X] ~~Mejorar init.~~ Verificar que init ya esté a punto.
  - [x] Declarar enum estados main.
  - [x] Implementar enum estados en getcommand
- - [ ] Hacer menu. *WIP*.
+ - [x] Hacer menu. *WIP*.
  - [x] Terminar gameloop.
  - [X] Hacer funcion move.
  - [X] Hacer funcion conquer.
@@ -13,6 +13,6 @@
  - [ ] No generar tablero si ya esta cargado.
  - [ ] Hacer save.
  - [ ] Hacer load.
- - [ ] Traducir printfs
+ - [x] Traducir printfs
  - [x] Hacer AI.
  - [ ] Hacer memory manager.
