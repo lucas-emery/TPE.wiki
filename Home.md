@@ -10,6 +10,7 @@
  - [X] Hacer funcion conquer.
  - [x] Hacer final de partida.
  - [ ] Nuevo Init.
+ - [ ] Errores de malloc mas descriptivos.
  - [ ] No generar tablero si ya esta cargado.
  - [ ] Hacer save.
  - [ ] Hacer load.
