@@ -1,7 +1,7 @@
 ## Backlog
 
  - [ ] Terminar máquina de estado (main loop).
- - [ ] Terminar render.
+ - [x] Terminar render.
  - [X] ~~Mejorar init.~~ Verificar que init ya esté a punto.
  - [x] Declarar enum estados main.
  - [x] Implementar enum estados en getcommand
