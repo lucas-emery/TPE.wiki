@@ -15,4 +15,4 @@
  - [ ] Hacer load.
  - [x] Traducir printfs
  - [x] Hacer AI.
- - [ ] Hacer memory manager.
+ - [ ] ~~Hacer memory manager.~~
