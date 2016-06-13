@@ -12,8 +12,8 @@
  - [x] Nuevo Init.
  - [x] Errores de malloc mas descriptivos.
  - [x] No generar tablero si ya esta cargado.
- - [ ] Hacer save.
+ - [x] Hacer save.
  - [x] Hacer load.
  - [x] Traducir printfs
  - [x] Hacer AI.
- - [ ] ~~Hacer memory manager.~~
+ - [ ] Revisar printf alterados por cambio de base a [0,0]
