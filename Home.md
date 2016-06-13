@@ -17,3 +17,4 @@
  - [x] Traducir printfs
  - [x] Hacer AI.
  - [ ] Revisar printf alterados por cambio de base a [0,0]
+ - [ ] mallocs getcommand
